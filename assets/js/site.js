@@ -243,10 +243,10 @@
         html += '<form data-gate class="mt-8 sm:mt-10" novalidate><h2 tabindex="-1" class="' + h2c + '">Your results are ready</h2><div class="mt-6 grid gap-4 md:grid-cols-2">' +
           '<label class="block"><span class="text-[16px] font-semibold text-[color:var(--emerald-deep)]">First name *</span><input name="first_name" required maxlength="200" autocomplete="given-name" class="' + inputClass + '"/></label>' +
           '<label class="block"><span class="text-[16px] font-semibold text-[color:var(--emerald-deep)]">Email *</span><input name="email" type="email" required maxlength="255" autocomplete="email" class="' + inputClass + '"/></label></div>' +
-          '<p class="mt-4 text-[15px] text-[color:var(--muted-foreground)]">We will send your score and nothing else you did not ask for.</p>' +
+          '<p class="mt-4 text-[15px] text-[color:var(--muted-foreground)]">Your details stay in your browser unless you choose to email your result to Rehana.</p>' +
           '<input type="text" name="company_url" tabindex="-1" autocomplete="off" aria-hidden="true" class="absolute -left-[10000px] h-px w-px overflow-hidden"/>' +
           '<div class="mt-7 flex flex-wrap items-center justify-between gap-3"><button type="button" data-go="back" class="' + secondaryBtn + '">Back</button><button type="submit" class="' + primaryBtn + '">See my score</button></div>' +
-          '<p class="mt-5 text-[15px] text-[color:var(--muted-foreground)]">We’ll use this only to follow up on your results. See our <a href="' + esc(privacy) + '" class="underline hover:text-[color:var(--gold)]">Privacy Policy</a>.</p></form>';
+          '<p class="mt-5 text-[15px] text-[color:var(--muted-foreground)]">See our <a href="' + esc(privacy) + '" class="underline hover:text-[color:var(--gold)]">Privacy Policy</a>.</p></form>';
       } else if (unlocked) {
         var p = pct(), b = band();
         var mail = 'mailto:rehana@niacinconsulting.com?subject=' + encodeURIComponent('Founder Decision Score: ' + p + ' (' + b[0] + ')') + '&body=' + encodeURIComponent(
