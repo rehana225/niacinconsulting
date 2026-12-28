@@ -141,7 +141,7 @@
       if (!tracked) { tracked = true; dl({ event: 'calculator_interaction', offer_id: 'profit-diagnosis' }); }
       var c = parse(calc.value);
       calc.setAttribute('aria-invalid', String(c === null));
-      dds.forEach(function (dd, i) { dd.textContent = c === null ? '—' : fmt(c * months[i]); });
+      dds.forEach(function (dd, i) { dd.textContent = c === null ? 'N/A' : fmt(c * months[i]); });
       if (c === null && !err) { err = document.createElement('p'); err.className = 'mt-2 text-[13px] text-[color:var(--destructive)]'; err.textContent = 'Enter a dollar amount, for example 150.'; calc.parentElement.insertAdjacentElement('afterend', err); }
       if (c !== null && err) { err.remove(); err = null; }
     });
