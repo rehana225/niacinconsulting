@@ -106,7 +106,7 @@
   });
 
   /* ---------- Offer page (/profit-diagnosis) ---------- */
-  var OFFER = { currency: 'USD', value: 997, items: [{ item_id: 'profit-diagnosis', item_name: 'The Profit Diagnosis', price: 997, quantity: 1 }] };
+  var OFFER = { currency: 'USD', value: 1295, items: [{ item_id: 'profit-diagnosis', item_name: 'The Profit Diagnosis', price: 1295, quantity: 1 }] };
   var buy = document.querySelectorAll('a[data-cta-location]');
   if (buy.length) {
     dl({ ecommerce: null }); dl({ event: 'view_item', offer_id: 'profit-diagnosis', ecommerce: OFFER });
@@ -155,7 +155,7 @@
     try { sessionStorage.setItem(key, '1'); } catch (e) {}
   }
   if (/\/audit-booked$/.test(path)) purchaseOnce('niacin_audit_purchase_sent', { event: 'purchase', offer: 'audit', offer_type: 'cancel-save', ecommerce: { value: 195, currency: 'USD', items: [{ item_id: 'pl-decision-readiness-audit', item_name: 'P&L Decision-Readiness Audit', item_category: 'cancel-save', price: 195, quantity: 1 }] } });
-  if (/\/review-booked$/.test(path)) purchaseOnce('niacin_review_purchase_sent', { event: 'purchase', offer: 'review', offer_type: 'review', offer_id: 'profit-diagnosis', ecommerce: { value: 997, currency: 'USD', items: [{ item_id: 'profit-diagnosis', item_name: 'The Profit Diagnosis', price: 997, quantity: 1 }] } });
+  if (/\/review-booked$/.test(path)) purchaseOnce('niacin_review_purchase_sent', { event: 'purchase', offer: 'review', offer_type: 'review', offer_id: 'profit-diagnosis', ecommerce: { value: 1295, currency: 'USD', items: [{ item_id: 'profit-diagnosis', item_name: 'The Profit Diagnosis', price: 1295, quantity: 1 }] } });
 
   /* ---------- Inquiry forms: browser checks the required fields, then a pre-addressed email opens ---------- */
   var FORMS = { 'Request a Strategic Conversation': 'Strategic conversation request', 'Send My Community Details': 'Community partnership inquiry', 'Check Availability': 'Speaking inquiry' };
