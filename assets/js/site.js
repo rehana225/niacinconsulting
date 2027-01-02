@@ -184,7 +184,7 @@
       var subject = kind + (who ? ': ' + who : '');
       var body = 'Hello Rehana,\n\n' + lines.join('\n') + '\n\nSent from ' + location.hostname + location.pathname;
       window.location.href = 'mailto:rehana@niacinconsulting.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-      status.textContent = 'Your email app should now be open with your details ready to send. If it did not open, email rehana@niacinconsulting.com.';
+      status.textContent = kind === 'Request a Strategic Conversation' ? 'Thank you — please press Send in your email app to submit your request. Rehana reviews each request, and approved people receive a booking link.' : 'Your email app should now be open with your details ready to send. If it did not open, email rehana@niacinconsulting.com.';
     });
   });
 
@@ -258,7 +258,7 @@
           '</div><span class="absolute top-1/2 h-6 w-[3px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[color:var(--gold)]" style="left:' + p + '%"></span></div><div class="mt-2 grid grid-cols-[30fr_25fr_25fr_20fr] gap-[3px] text-[14px] font-medium text-[#4f5149]">' +
           BANDS.map(function (x) { return '<span' + (x === b[0] ? ' class="font-semibold text-[color:var(--emerald-deep)]"' : '') + '>' + x + '</span>'; }).join('') + '</div></div>' +
           '<p class="mt-6 max-w-[56ch] text-[18px] leading-[1.6] text-[#4f5149]">' + b[1] + '</p>' +
-          '<div class="mt-8 flex flex-wrap gap-3"><a href="' + root + 'profit-diagnosis" class="' + primaryBtn + '">See the Profit Diagnosis</a><a href="' + root + 'financial-decision-architecture" class="' + secondaryBtn + '">Explore the Architecture</a></div>' +
+          '<div class="mt-8 flex flex-wrap gap-3"><a href="' + root + 'profit-diagnosis" class="' + primaryBtn + '">See the Profit Diagnosis — $1,295</a><a href="' + root + 'strategic-conversation" class="' + secondaryBtn + '">Request a Strategic Conversation</a></div>' +
           '<p class="mt-6 text-[15px] text-[color:var(--muted-foreground)]">Want Rehana to see your result? <a class="underline hover:text-[color:var(--gold)]" href="' + mail + '">Email it to her</a>.</p></div>';
       }
       card.innerHTML = html;
